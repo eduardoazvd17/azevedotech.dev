@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Eduardo Azevedo">
+    <title>Giro: guia de mototurismo pelo Brasil</title>
+    <meta name="description" content="Monumentos Rota Biker, pontos turísticos, postos, oficinas e hospedagens no mapa, com rotas que mostram o que há no caminho. Para Android e iOS.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f0f11" media="(prefers-color-scheme: dark)">
+
+    <link rel="alternate" hreflang="pt" href="https://azevedotech.dev/projects/giro/?lang=pt">
+    <link rel="alternate" hreflang="en" href="https://azevedotech.dev/projects/giro/?lang=en">
+    <link rel="alternate" hreflang="es" href="https://azevedotech.dev/projects/giro/?lang=es">
+    <link rel="alternate" hreflang="x-default" href="https://azevedotech.dev/projects/giro/?lang=en">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Azevedo Tech Solutions">
+    <meta property="og:url" content="https://azevedotech.dev/projects/giro/">
+    <meta property="og:title" content="Giro: guia de mototurismo pelo Brasil">
+    <meta property="og:description" content="Monumentos Rota Biker, pontos turísticos, postos, oficinas e hospedagens no mapa, com rotas que mostram o que há no caminho. Para Android e iOS.">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta name="twitter:card" content="summary">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Giro",
+        "url": "https://azevedotech.dev/projects/giro/",
+        "description": "Monumentos Rota Biker, pontos turísticos, postos, oficinas e hospedagens no mapa, com rotas que mostram o que há no caminho. Para Android e iOS.",
+        "image": "https://azevedotech.dev/icons/giro.png",
+        "operatingSystem": "Android, iOS",
+        "applicationCategory": "TravelApplication",
+        "inLanguage": [
+            "pt-BR",
+            "en"
+        ],
+        "author": {
+            "@type": "Person",
+            "@id": "https://azevedotech.dev/#eduardo",
+            "name": "Eduardo Azevedo",
+            "url": "https://azevedotech.dev/"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "@id": "https://azevedotech.dev/#organization",
+            "name": "Azevedo Tech Solutions",
+            "url": "https://azevedotech.dev/"
+        }
+    }
+    </script>
+    <link rel="icon" href="../../icons/giro.png" type="image/png">
+    <link rel="apple-touch-icon" href="../../icons/giro.png" type="image/png">
+    <script>
+        // Aplica o tema salvo (ou ?theme=) antes da primeira pintura, para a página não piscar.
+        (function () {
+            try {
+                var theme = new URLSearchParams(location.search).get('theme');
+                if (theme !== 'light' && theme !== 'dark') theme = localStorage.getItem('theme');
+                if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="../../css/styles.css?v=20261021a">
+    <link rel="stylesheet" href="../../css/project.css?v=20261012e">
+</head>
+
+<body>
+    <a class="skip-link" href="#content" data-i18n="ui_skip">Pular para o conteúdo</a>
+    <header class="project-topbar">
+        <div class="container project-topbar-inner">
+            <a class="project-back" href="../../">
+                <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg> <span data-i18n="ui_back">Início</span>
+            </a>
+            <div class="site-prefs">
+                <div class="pref-menu" data-lang-menu></div>
+                <div class="pref-menu" data-theme-menu></div>
+            </div>
+        </div>
+    </header>
+
+    <main id="content" tabindex="-1">
+        <section class="project-header">
+            <div class="container project-header-inner">
+                <img class="project-header-icon" src="../../images/thumbs/giro.png" width="120" height="120" fetchpriority="high" alt="Giro">
+                <div>
+                    <p class="project-kicker" data-i18n="kicker">App mobile · Android e iOS · Em desenvolvimento</p>
+                    <h1 translate="no">Giro</h1>
+                    <p class="project-lede" data-i18n="tagline">Descubra monumentos, pontos turísticos e paradas para a moto pelo Brasil e veja o que há no caminho de cada rota.</p>
+                    <div class="project-actions">
+                    <a class="button button--ghost" href="termsAndPolicy/">
+                        <span data-i18n="ui_terms">Termos de Uso e Política de Privacidade</span>
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-block">
+            <div class="container project-block-inner">
+                <h2 data-i18n="ui_about">Sobre</h2>
+                <div class="project-block-body">
+                    <p data-i18n="about_0">O Giro reúne no mapa mais de 148 mil locais para quem viaja de moto: monumentos da Rota Biker, monumentos públicos, pontos turísticos, postos, oficinas, hospedagens e restaurantes. O catálogo vem embarcado no app, então a busca de locais não depende da internet.</p>
+                    <p data-i18n="about_1">Ao traçar uma rota, o app mostra os locais a até 500 metros do trajeto, na ordem do caminho, e você pode adicionar paradas para montar um roteiro passando por cada uma. A navegação é por voz, no próprio app, ou no Google Maps, no Waze ou no Apple Mapas.</p>
+                    <p data-i18n="about_2">Os locais vêm do OpenStreetMap, dos monumentos divulgados pelo projeto Rota Biker e da comunidade, que cadastra novos pontos e os confirma com check-ins. O Giro é independente e não tem vínculo com o projeto Rota Biker.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-block">
+            <div class="container project-block-inner">
+                <h2 data-i18n="ui_features">Recursos</h2>
+                <div class="project-block-body">
+                    <dl class="feature-list">
+                        <div>
+                            <dt data-i18n="feature_0_title">Monumentos Rota Biker</dt>
+                            <dd data-i18n="feature_0_text">Os monumentos do projeto, numerados, em uma categoria própria no mapa e na lista.</dd>
+                        </div>
+                        <div>
+                            <dt data-i18n="feature_1_title">No caminho</dt>
+                            <dd data-i18n="feature_1_text">Locais próximos ao trajeto, por categoria, para decidir onde parar.</dd>
+                        </div>
+                        <div>
+                            <dt data-i18n="feature_2_title">Rotas com paradas</dt>
+                            <dd data-i18n="feature_2_text">Monte um roteiro com várias paradas e reorganize a ordem quando quiser.</dd>
+                        </div>
+                        <div>
+                            <dt data-i18n="feature_3_title">Navegação por voz</dt>
+                            <dd data-i18n="feature_3_text">Instruções curva a curva no Giro ou abertura direta no app de mapas preferido.</dd>
+                        </div>
+                        <div>
+                            <dt data-i18n="feature_4_title">Quero ir e Já visitei</dt>
+                            <dd data-i18n="feature_4_text">Listas pessoais para planejar os próximos passeios e guardar os que já fez.</dd>
+                        </div>
+                        <div>
+                            <dt data-i18n="feature_5_title">Comunidade</dt>
+                            <dd data-i18n="feature_5_text">Locais cadastrados por motociclistas e confirmados com check-in no próprio local.</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-block">
+            <div class="container project-block-inner">
+                <h2 data-i18n="ui_build">Como foi feito</h2>
+                <div class="project-block-body">
+                    <p data-i18n="build_0">Desenvolvi o app em Flutter, com uma arquitetura organizada por feature. O catálogo é gerado a partir do extrato do OpenStreetMap do Brasil, filtrado com osmium e um script em Python, e vai no app como GeoJSON compactado. Um isolate do Dart mantém o catálogo indexado em grade para as buscas, a lista paginada e a consulta dos locais ao longo da rota.</p>
+                    <p data-i18n="build_1">O mapa usa camadas nativas do Mapbox com agrupamento de pontos, e as rotas, a busca de endereços e a navegação também usam o Mapbox. Conta, locais da comunidade, check-ins e listas ficam no Firebase.</p>
+                    <ul class="stack-list">
+                        <li>Flutter</li>
+                        <li>Dart</li>
+                        <li>Dart Isolates</li>
+                        <li>GetX</li>
+                        <li>Mapbox</li>
+                        <li>OpenStreetMap</li>
+                        <li>osmium</li>
+                        <li>Python</li>
+                        <li>Firebase Auth</li>
+                        <li>Cloud Firestore</li>
+                        <li>Firebase Analytics</li>
+                        <li>Crashlytics</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-block">
+            <div class="container project-block-inner">
+                <h2 data-i18n="ui_privacy">Privacidade</h2>
+                <div class="project-block-body">
+                    <p data-i18n="privacy">A conta guarda seu perfil, seu histórico de rotas e suas listas, visíveis só para você. A localização é usada enquanto o app está aberto e não é acompanhada em segundo plano. O app não tem anúncios e usa o Firebase para estatísticas de uso e relatórios de falha. Você pode excluir a conta e todos os seus dados pelo próprio app.</p>
+                    <p><a class="text-link" href="termsAndPolicy/"><span data-i18n="ui_terms">Termos de Uso e Política de Privacidade</span><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-block" id="contact">
+            <div class="container project-block-inner">
+                <h2 data-i18n="ui_contact">Contato</h2>
+                <div class="project-block-body">
+                    <p data-i18n="contact">Dúvidas, sugestões, avisos sobre locais ou pedidos sobre seus dados:</p>
+                    <p><a class="text-link" href="mailto:azevedotechsolutions@gmail.com"><span>azevedotechsolutions@gmail.com</span><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer-inner">
+            <p>&copy; <span id="current-year">2026</span> <span translate="no">Azevedo Tech Solutions</span><span class="footer-sep"> · </span><span
+                    class="footer-cnpj" translate="no">Azevedo Soluções Tecnológicas Ltda.</span><span class="footer-sep"> · </span><span
+                    class="footer-cnpj">CNPJ 55.705.600/0001-47</span></p>
+            <a href="#top" data-i18n="back_to_top" data-scroll-top>Voltar ao topo</a>
+        </div>
+    </footer>
+
+        <script>
+        window.PROJECT_I18N = {
+            "pt": {
+                "meta_title": "Giro: guia de mototurismo pelo Brasil",
+                "meta_description": "Monumentos Rota Biker, pontos turísticos, postos, oficinas e hospedagens no mapa, com rotas que mostram o que há no caminho. Para Android e iOS.",
+                "ui_skip": "Pular para o conteúdo",
+                "ui_back": "Início",
+                "kicker": "App mobile · Android e iOS · Em desenvolvimento",
+                "tagline": "Descubra monumentos, pontos turísticos e paradas para a moto pelo Brasil e veja o que há no caminho de cada rota.",
+                "ui_terms": "Termos de Uso e Política de Privacidade",
+                "ui_about": "Sobre",
+                "about_0": "O Giro reúne no mapa mais de 148 mil locais para quem viaja de moto: monumentos da Rota Biker, monumentos públicos, pontos turísticos, postos, oficinas, hospedagens e restaurantes. O catálogo vem embarcado no app, então a busca de locais não depende da internet.",
+                "about_1": "Ao traçar uma rota, o app mostra os locais a até 500 metros do trajeto, na ordem do caminho, e você pode adicionar paradas para montar um roteiro passando por cada uma. A navegação é por voz, no próprio app, ou no Google Maps, no Waze ou no Apple Mapas.",
+                "about_2": "Os locais vêm do OpenStreetMap, dos monumentos divulgados pelo projeto Rota Biker e da comunidade, que cadastra novos pontos e os confirma com check-ins. O Giro é independente e não tem vínculo com o projeto Rota Biker.",
+                "ui_features": "Recursos",
+                "feature_0_title": "Monumentos Rota Biker",
+                "feature_0_text": "Os monumentos do projeto, numerados, em uma categoria própria no mapa e na lista.",
+                "feature_1_title": "No caminho",
+                "feature_1_text": "Locais próximos ao trajeto, por categoria, para decidir onde parar.",
+                "feature_2_title": "Rotas com paradas",
+                "feature_2_text": "Monte um roteiro com várias paradas e reorganize a ordem quando quiser.",
+                "feature_3_title": "Navegação por voz",
+                "feature_3_text": "Instruções curva a curva no Giro ou abertura direta no app de mapas preferido.",
+                "feature_4_title": "Quero ir e Já visitei",
+                "feature_4_text": "Listas pessoais para planejar os próximos passeios e guardar os que já fez.",
+                "feature_5_title": "Comunidade",
+                "feature_5_text": "Locais cadastrados por motociclistas e confirmados com check-in no próprio local.",
+                "ui_build": "Como foi feito",
+                "build_0": "Desenvolvi o app em Flutter, com uma arquitetura organizada por feature. O catálogo é gerado a partir do extrato do OpenStreetMap do Brasil, filtrado com osmium e um script em Python, e vai no app como GeoJSON compactado. Um isolate do Dart mantém o catálogo indexado em grade para as buscas, a lista paginada e a consulta dos locais ao longo da rota.",
+                "build_1": "O mapa usa camadas nativas do Mapbox com agrupamento de pontos, e as rotas, a busca de endereços e a navegação também usam o Mapbox. Conta, locais da comunidade, check-ins e listas ficam no Firebase.",
+                "ui_privacy": "Privacidade",
+                "privacy": "A conta guarda seu perfil, seu histórico de rotas e suas listas, visíveis só para você. A localização é usada enquanto o app está aberto e não é acompanhada em segundo plano. O app não tem anúncios e usa o Firebase para estatísticas de uso e relatórios de falha. Você pode excluir a conta e todos os seus dados pelo próprio app.",
+                "ui_contact": "Contato",
+                "contact": "Dúvidas, sugestões, avisos sobre locais ou pedidos sobre seus dados:",
+                "back_to_top": "Voltar ao topo"
+            },
+            "en": {
+                "meta_title": "Giro: motorcycle touring guide for Brazil",
+                "meta_description": "Rota Biker monuments, tourist spots, gas stations, workshops and lodging on the map, with routes that show what is on the way. For Android and iOS.",
+                "ui_skip": "Skip to content",
+                "ui_back": "Home",
+                "kicker": "Mobile app · Android and iOS · In development",
+                "tagline": "Discover monuments, tourist spots and stops for your bike across Brazil, and see what is on the way of every route.",
+                "ui_terms": "Terms of Use and Privacy Policy",
+                "ui_about": "About",
+                "about_0": "Giro brings together more than 148,000 places on the map for people who travel by motorcycle: Rota Biker monuments, public monuments, tourist spots, gas stations, workshops, lodging and restaurants. The catalog ships with the app, so searching for places does not depend on the internet.",
+                "about_1": "When you plan a route, the app shows the places within 500 meters of it, in route order, and you can add stops to build a trip through each one. Navigation is by voice, in the app itself, or in Google Maps, Waze or Apple Maps.",
+                "about_2": "Places come from OpenStreetMap, from the monuments listed by the Rota Biker project and from the community, which adds new spots and confirms them with check-ins. Giro is independent and is not affiliated with the Rota Biker project.",
+                "ui_features": "Features",
+                "feature_0_title": "Rota Biker monuments",
+                "feature_0_text": "The project's monuments, numbered, in their own category on the map and in the list.",
+                "feature_1_title": "Along the way",
+                "feature_1_text": "Places near the route, by category, to decide where to stop.",
+                "feature_2_title": "Routes with stops",
+                "feature_2_text": "Build a trip with several stops and reorder them whenever you like.",
+                "feature_3_title": "Voice navigation",
+                "feature_3_text": "Turn-by-turn directions in Giro, or open your favorite maps app directly.",
+                "feature_4_title": "Want to go and Been here",
+                "feature_4_text": "Personal lists to plan your next rides and keep the ones you have done.",
+                "feature_5_title": "Community",
+                "feature_5_text": "Places added by riders and confirmed with on-site check-ins.",
+                "ui_build": "How it was built",
+                "build_0": "I built the app in Flutter, with a feature-based architecture. The catalog is generated from the OpenStreetMap extract for Brazil, filtered with osmium and a Python script, and ships in the app as compressed GeoJSON. A Dart isolate keeps the catalog in a grid index for search, the paginated list and the lookup of places along the route.",
+                "build_1": "The map uses native Mapbox layers with point clustering, and routes, address search and navigation also use Mapbox. Accounts, community places, check-ins and lists are stored in Firebase.",
+                "ui_privacy": "Privacy",
+                "privacy": "Your account stores your profile, your recent routes and your lists, visible only to you. Location is used while the app is open and is not tracked in the background. The app has no ads and uses Firebase for usage statistics and crash reports. You can delete your account and all your data from the app itself.",
+                "ui_contact": "Contact",
+                "contact": "Questions, suggestions, reports about places or requests about your data:",
+                "back_to_top": "Back to top"
+            },
+            "es": {
+                "meta_title": "Giro: guía de mototurismo por Brasil",
+                "meta_description": "Monumentos Rota Biker, lugares turísticos, gasolineras, talleres y alojamientos en el mapa, con rutas que muestran lo que hay en el camino. Para Android e iOS.",
+                "ui_skip": "Saltar al contenido",
+                "ui_back": "Inicio",
+                "kicker": "App móvil · Android y iOS · En desarrollo",
+                "tagline": "Descubre monumentos, lugares turísticos y paradas para la moto por Brasil y mira lo que hay en el camino de cada ruta.",
+                "ui_terms": "Términos de Uso y Política de Privacidad",
+                "ui_about": "Acerca de",
+                "about_0": "Giro reúne en el mapa más de 148 mil lugares para quien viaja en moto: monumentos de la Rota Biker, monumentos públicos, lugares turísticos, gasolineras, talleres, alojamientos y restaurantes. El catálogo viene incluido en la app, así que la búsqueda de lugares no depende de internet.",
+                "about_1": "Al trazar una ruta, la app muestra los lugares a menos de 500 metros del trayecto, en el orden del camino, y puedes añadir paradas para armar un recorrido que pase por cada una. La navegación es por voz, en la propia app, o en Google Maps, Waze o Apple Maps.",
+                "about_2": "Los lugares provienen de OpenStreetMap, de los monumentos divulgados por el proyecto Rota Biker y de la comunidad, que registra nuevos puntos y los confirma con check-ins. Giro es independiente y no tiene vínculo con el proyecto Rota Biker.",
+                "ui_features": "Funciones",
+                "feature_0_title": "Monumentos Rota Biker",
+                "feature_0_text": "Los monumentos del proyecto, numerados, en una categoría propia en el mapa y en la lista.",
+                "feature_1_title": "En el camino",
+                "feature_1_text": "Lugares cercanos al trayecto, por categoría, para decidir dónde parar.",
+                "feature_2_title": "Rutas con paradas",
+                "feature_2_text": "Arma un recorrido con varias paradas y cambia el orden cuando quieras.",
+                "feature_3_title": "Navegación por voz",
+                "feature_3_text": "Indicaciones giro a giro en Giro o apertura directa en tu app de mapas favorita.",
+                "feature_4_title": "Quiero ir y Ya fui",
+                "feature_4_text": "Listas personales para planificar los próximos viajes y guardar los que ya hiciste.",
+                "feature_5_title": "Comunidad",
+                "feature_5_text": "Lugares registrados por motociclistas y confirmados con check-in en el propio lugar.",
+                "ui_build": "Cómo se hizo",
+                "build_0": "Desarrollé la app en Flutter, con una arquitectura organizada por funcionalidad. El catálogo se genera a partir del extracto de OpenStreetMap de Brasil, filtrado con osmium y un script en Python, y va en la app como GeoJSON comprimido. Un isolate de Dart mantiene el catálogo indexado en cuadrícula para las búsquedas, la lista paginada y la consulta de lugares a lo largo de la ruta.",
+                "build_1": "El mapa usa capas nativas de Mapbox con agrupación de puntos, y las rutas, la búsqueda de direcciones y la navegación también usan Mapbox. La cuenta, los lugares de la comunidad, los check-ins y las listas se guardan en Firebase.",
+                "ui_privacy": "Privacidad",
+                "privacy": "La cuenta guarda tu perfil, tu historial de rutas y tus listas, visibles solo para ti. La ubicación se usa mientras la app está abierta y no se sigue en segundo plano. La app no tiene anuncios y usa Firebase para estadísticas de uso e informes de fallos. Puedes eliminar la cuenta y todos tus datos desde la propia app.",
+                "ui_contact": "Contacto",
+                "contact": "Preguntas, sugerencias, avisos sobre lugares o solicitudes sobre tus datos:",
+                "back_to_top": "Volver arriba"
+            }
+        };
+    </script>
+    <script src="../../js/preferences.js?v=20261019a"></script>
+    <script src="../../js/project.js?v=20261012b"></script>
+</body>
+
+</html>
