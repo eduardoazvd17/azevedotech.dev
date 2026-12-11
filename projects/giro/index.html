@@ -130,7 +130,7 @@
                 <div class="project-block-body">
                     <p data-i18n="about_0">O Giro reúne no mapa mais de 148 mil locais para quem viaja de moto: monumentos da Rota Biker, monumentos públicos, pontos turísticos, postos, oficinas, hospedagens e restaurantes. O catálogo vem embarcado no app, então a busca de locais não depende da internet.</p>
                     <p data-i18n="about_1">Ao traçar uma rota, o app mostra os locais a até 500 metros do trajeto, na ordem do caminho, e você pode adicionar paradas para montar um roteiro passando por cada uma. A navegação é por voz, no próprio app, ou no Google Maps, no Waze ou no Apple Mapas.</p>
-                    <p data-i18n="about_2">Os locais vêm do OpenStreetMap, dos monumentos divulgados pelo projeto Rota Biker e da comunidade, que cadastra novos pontos e os confirma com check-ins. O Giro é independente e não tem vínculo com o projeto Rota Biker.</p>
+                    <p data-i18n="about_2">Os locais vêm do OpenStreetMap, e dos monumentos divulgados pelo projeto Rota Biker. O Giro é independente e não tem vínculo com o projeto Rota Biker.</p>
                 </div>
             </div>
         </section>
@@ -161,8 +161,8 @@
                             <dd data-i18n="feature_4_text">Listas pessoais para planejar os próximos passeios e guardar os que já fez.</dd>
                         </div>
                         <div>
-                            <dt data-i18n="feature_5_title">Comunidade</dt>
-                            <dd data-i18n="feature_5_text">Locais cadastrados por motociclistas e confirmados com check-in no próprio local.</dd>
+                            <dt data-i18n="feature_5_title">Clima na rota</dt>
+                            <dd data-i18n="feature_5_text">Previsão de chuva, neblina e vento forte ao longo do trajeto, no horário em que você vai passar.</dd>
                         </div>
                     </dl>
                 </div>
@@ -174,7 +174,7 @@
                 <h2 data-i18n="ui_build">Como foi feito</h2>
                 <div class="project-block-body">
                     <p data-i18n="build_0">Desenvolvi o app em Flutter, com uma arquitetura organizada por feature. O catálogo é gerado a partir do extrato do OpenStreetMap do Brasil, filtrado com osmium e um script em Python, e vai no app como GeoJSON compactado. Um isolate do Dart mantém o catálogo indexado em grade para as buscas, a lista paginada e a consulta dos locais ao longo da rota.</p>
-                    <p data-i18n="build_1">O mapa usa camadas nativas do Mapbox com agrupamento de pontos, e as rotas, a busca de endereços e a navegação também usam o Mapbox. Conta, locais da comunidade, check-ins e listas ficam no Firebase.</p>
+                    <p data-i18n="build_1">O mapa usa camadas nativas do Mapbox com agrupamento de pontos, e as rotas, a busca de endereços e a navegação também usam o Mapbox. Conta, listas e locais pessoais ficam no Firebase.</p>
                     <ul class="stack-list">
                         <li>Flutter</li>
                         <li>Dart</li>
@@ -244,7 +244,7 @@
                 "ui_about": "Sobre",
                 "about_0": "O Giro reúne no mapa mais de 148 mil locais para quem viaja de moto: monumentos da Rota Biker, monumentos públicos, pontos turísticos, postos, oficinas, hospedagens e restaurantes. O catálogo vem embarcado no app, então a busca de locais não depende da internet.",
                 "about_1": "Ao traçar uma rota, o app mostra os locais a até 500 metros do trajeto, na ordem do caminho, e você pode adicionar paradas para montar um roteiro passando por cada uma. A navegação é por voz, no próprio app, ou no Google Maps, no Waze ou no Apple Mapas.",
-                "about_2": "Os locais vêm do OpenStreetMap, dos monumentos divulgados pelo projeto Rota Biker e da comunidade, que cadastra novos pontos e os confirma com check-ins. O Giro é independente e não tem vínculo com o projeto Rota Biker.",
+                "about_2": "Os locais vêm do OpenStreetMap, e dos monumentos divulgados pelo projeto Rota Biker. O Giro é independente e não tem vínculo com o projeto Rota Biker.",
                 "ui_features": "Recursos",
                 "feature_0_title": "Monumentos Rota Biker",
                 "feature_0_text": "Os monumentos do projeto, numerados, em uma categoria própria no mapa e na lista.",
@@ -256,11 +256,11 @@
                 "feature_3_text": "Instruções curva a curva no Giro ou abertura direta no app de mapas preferido.",
                 "feature_4_title": "Quero ir e Já visitei",
                 "feature_4_text": "Listas pessoais para planejar os próximos passeios e guardar os que já fez.",
-                "feature_5_title": "Comunidade",
-                "feature_5_text": "Locais cadastrados por motociclistas e confirmados com check-in no próprio local.",
+                "feature_5_title": "Clima na rota",
+                "feature_5_text": "Previsão de chuva, neblina e vento forte ao longo do trajeto, no horário em que você vai passar.",
                 "ui_build": "Como foi feito",
                 "build_0": "Desenvolvi o app em Flutter, com uma arquitetura organizada por feature. O catálogo é gerado a partir do extrato do OpenStreetMap do Brasil, filtrado com osmium e um script em Python, e vai no app como GeoJSON compactado. Um isolate do Dart mantém o catálogo indexado em grade para as buscas, a lista paginada e a consulta dos locais ao longo da rota.",
-                "build_1": "O mapa usa camadas nativas do Mapbox com agrupamento de pontos, e as rotas, a busca de endereços e a navegação também usam o Mapbox. Conta, locais da comunidade, check-ins e listas ficam no Firebase.",
+                "build_1": "O mapa usa camadas nativas do Mapbox com agrupamento de pontos, e as rotas, a busca de endereços e a navegação também usam o Mapbox. Conta, listas e locais pessoais ficam no Firebase.",
                 "ui_privacy": "Privacidade",
                 "privacy": "A conta guarda seu perfil, seu histórico de rotas e suas listas, visíveis só para você. A localização é usada enquanto o app está aberto e não é acompanhada em segundo plano. O app não tem anúncios e usa o Firebase para estatísticas de uso e relatórios de falha. Você pode excluir a conta e todos os seus dados pelo próprio app.",
                 "ui_contact": "Contato",
@@ -286,7 +286,7 @@
                 "ui_about": "About",
                 "about_0": "Giro brings together more than 148,000 places on the map for people who travel by motorcycle: Rota Biker monuments, public monuments, tourist spots, gas stations, workshops, lodging and restaurants. The catalog ships with the app, so searching for places does not depend on the internet.",
                 "about_1": "When you plan a route, the app shows the places within 500 meters of it, in route order, and you can add stops to build a trip through each one. Navigation is by voice, in the app itself, or in Google Maps, Waze or Apple Maps.",
-                "about_2": "Places come from OpenStreetMap, from the monuments listed by the Rota Biker project and from the community, which adds new spots and confirms them with check-ins. Giro is independent and is not affiliated with the Rota Biker project.",
+                "about_2": "Places come from OpenStreetMap, and from the monuments listed by the Rota Biker project. Giro is independent and is not affiliated with the Rota Biker project.",
                 "ui_features": "Features",
                 "feature_0_title": "Rota Biker monuments",
                 "feature_0_text": "The project's monuments, numbered, in their own category on the map and in the list.",
@@ -298,11 +298,11 @@
                 "feature_3_text": "Turn-by-turn directions in Giro, or open your favorite maps app directly.",
                 "feature_4_title": "Want to go and Been here",
                 "feature_4_text": "Personal lists to plan your next rides and keep the ones you have done.",
-                "feature_5_title": "Community",
-                "feature_5_text": "Places added by riders and confirmed with on-site check-ins.",
+                "feature_5_title": "Route weather",
+                "feature_5_text": "Rain, fog and strong wind forecast along the route, for the time you will pass each stretch.",
                 "ui_build": "How it was built",
                 "build_0": "I built the app in Flutter, with a feature-based architecture. The catalog is generated from the OpenStreetMap extract for Brazil, filtered with osmium and a Python script, and ships in the app as compressed GeoJSON. A Dart isolate keeps the catalog in a grid index for search, the paginated list and the lookup of places along the route.",
-                "build_1": "The map uses native Mapbox layers with point clustering, and routes, address search and navigation also use Mapbox. Accounts, community places, check-ins and lists are stored in Firebase.",
+                "build_1": "The map uses native Mapbox layers with point clustering, and routes, address search and navigation also use Mapbox. Accounts, lists and personal places are stored in Firebase.",
                 "ui_privacy": "Privacy",
                 "privacy": "Your account stores your profile, your recent routes and your lists, visible only to you. Location is used while the app is open and is not tracked in the background. The app has no ads and uses Firebase for usage statistics and crash reports. You can delete your account and all your data from the app itself.",
                 "ui_contact": "Contact",
@@ -328,7 +328,7 @@
                 "ui_about": "Acerca de",
                 "about_0": "Giro reúne en el mapa más de 148 mil lugares para quien viaja en moto: monumentos de la Rota Biker, monumentos públicos, lugares turísticos, gasolineras, talleres, alojamientos y restaurantes. El catálogo viene incluido en la app, así que la búsqueda de lugares no depende de internet.",
                 "about_1": "Al trazar una ruta, la app muestra los lugares a menos de 500 metros del trayecto, en el orden del camino, y puedes añadir paradas para armar un recorrido que pase por cada una. La navegación es por voz, en la propia app, o en Google Maps, Waze o Apple Maps.",
-                "about_2": "Los lugares provienen de OpenStreetMap, de los monumentos divulgados por el proyecto Rota Biker y de la comunidad, que registra nuevos puntos y los confirma con check-ins. Giro es independiente y no tiene vínculo con el proyecto Rota Biker.",
+                "about_2": "Los lugares provienen de OpenStreetMap, y de los monumentos divulgados por el proyecto Rota Biker. Giro es independiente y no tiene vínculo con el proyecto Rota Biker.",
                 "ui_features": "Funciones",
                 "feature_0_title": "Monumentos Rota Biker",
                 "feature_0_text": "Los monumentos del proyecto, numerados, en una categoría propia en el mapa y en la lista.",
@@ -340,11 +340,11 @@
                 "feature_3_text": "Indicaciones giro a giro en Giro o apertura directa en tu app de mapas favorita.",
                 "feature_4_title": "Quiero ir y Ya fui",
                 "feature_4_text": "Listas personales para planificar los próximos viajes y guardar los que ya hiciste.",
-                "feature_5_title": "Comunidad",
-                "feature_5_text": "Lugares registrados por motociclistas y confirmados con check-in en el propio lugar.",
+                "feature_5_title": "Clima en la ruta",
+                "feature_5_text": "Pronóstico de lluvia, niebla y viento fuerte a lo largo del trayecto, para la hora en que pasarás.",
                 "ui_build": "Cómo se hizo",
                 "build_0": "Desarrollé la app en Flutter, con una arquitectura organizada por funcionalidad. El catálogo se genera a partir del extracto de OpenStreetMap de Brasil, filtrado con osmium y un script en Python, y va en la app como GeoJSON comprimido. Un isolate de Dart mantiene el catálogo indexado en cuadrícula para las búsquedas, la lista paginada y la consulta de lugares a lo largo de la ruta.",
-                "build_1": "El mapa usa capas nativas de Mapbox con agrupación de puntos, y las rutas, la búsqueda de direcciones y la navegación también usan Mapbox. La cuenta, los lugares de la comunidad, los check-ins y las listas se guardan en Firebase.",
+                "build_1": "El mapa usa capas nativas de Mapbox con agrupación de puntos, y las rutas, la búsqueda de direcciones y la navegación también usan Mapbox. La cuenta, las listas y los lugares personales se guardan en Firebase.",
                 "ui_privacy": "Privacidad",
                 "privacy": "La cuenta guarda tu perfil, tu historial de rutas y tus listas, visibles solo para ti. La ubicación se usa mientras la app está abierta y no se sigue en segundo plano. La app no tiene anuncios y usa Firebase para estadísticas de uso e informes de fallos. Puedes eliminar la cuenta y todos tus datos desde la propia app.",
                 "ui_contact": "Contacto",
